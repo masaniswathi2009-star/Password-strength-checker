@@ -1,0 +1,6 @@
+{
+  "name": "Password Strength Checker",
+  "description": "A simple, beginner-friendly tool to check password strength across length, uppercase letters, lowercase letters, numbers, and special characters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
